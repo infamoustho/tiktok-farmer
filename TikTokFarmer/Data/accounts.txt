@@ -1,0 +1,7 @@
+# TikTok Accounts
+# Format: username|password|2fa_secret
+# Example: user123|pass123|JBSWY3DPEHPK3PXP
+
+username1|password1|TOTP_SECRET_HERE
+username2|password2|
+username3|password3|TOTP_SECRET_HERE
